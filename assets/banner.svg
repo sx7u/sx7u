@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none">
+  <title>Shady / sx_7u — A little curiosity. A lot of possibility.</title>
+  <desc>A charcoal banner with white lettering, cobalt orbital artwork, a top-center eclipse, and small coral accents.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(982 206) rotate(90) scale(300 390)" gradientUnits="userSpaceOnUse"><stop stop-color="#2459D8" stop-opacity=".32"/><stop offset="1" stop-color="#090B10" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sphere" cx=".3" cy=".25" r=".8"><stop stop-color="#3976F5"/><stop offset=".48" stop-color="#2459D8"/><stop offset="1" stop-color="#091B4A"/></radialGradient>
+    <radialGradient id="eclipse" cx=".5" cy=".5" r=".5"><stop offset=".66" stop-color="#2459D8" stop-opacity="0"/><stop offset=".75" stop-color="#3269E8" stop-opacity=".5"/><stop offset="1" stop-color="#2459D8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="orbit" x1="820" y1="100" x2="1150" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#3269E8" stop-opacity=".12"/><stop offset="1" stop-color="#2459D8" stop-opacity=".02"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="420" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="420" fill="#090B10"/>
+    <rect width="1200" height="420" fill="url(#glow)"/>
+    <circle cx="600" cy="-110" r="250" fill="url(#eclipse)"/>
+    <circle cx="600" cy="-110" r="177" fill="#090B10" stroke="#3269E8" stroke-opacity=".65"/>
+    <g fill="#FFFFFF" opacity=".3"><circle cx="604" cy="40" r="1"/><circle cx="749" cy="116" r="1"/><circle cx="1109" cy="59" r="1.5"/><circle cx="805" cy="334" r="1"/><circle cx="1130" cy="345" r="1"/><circle cx="692" cy="363" r="1"/><circle cx="1029" cy="374" r="1"/><circle cx="55" cy="338" r="1"/></g>
+    <g stroke="#3269E8"><circle cx="992" cy="210" r="170" opacity=".3"/><circle cx="992" cy="210" r="126" fill="url(#orbit)" stroke-opacity=".4"/><ellipse cx="992" cy="210" rx="192" ry="64" transform="rotate(-35 992 210)" opacity=".7"/><circle cx="992" cy="210" r="73" fill="url(#sphere)" stroke-opacity=".8"/></g>
+    <circle cx="995" cy="40" r="4" fill="#5C91FF"/>
+    <circle cx="869" cy="235" r="5" fill="#FF6B76"/>
+    <path d="m1095 302 3-12 3 12 12 3-12 3-3 12-3-12-12-3z" fill="#FF6B76"/>
+    <g transform="translate(992 210)"><ellipse rx="50" ry="21" transform="rotate(-35)" stroke="#5C91FF" stroke-width="2.2"/><circle r="26" fill="url(#sphere)" stroke="#3269E8" stroke-width="1.5"/><path d="M-25 11c7 4 23 0 39-11s28-23 27-30" stroke="#5C91FF" stroke-width="3" stroke-linecap="round"/><circle cx="36.8" cy="-25.8" r="5.5" fill="#FF6B76" stroke="#FF8E96"/></g>
+    <text x="65" y="69" fill="#BCBFC9" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="3">SHADY / SX_7U</text>
+    <text x="65" y="172" fill="#FAFAFA" font-family="Segoe UI,Arial,sans-serif" font-size="62" font-weight="600" letter-spacing="-2">A little curiosity.</text>
+    <text x="65" y="250" fill="#5C91FF" font-family="Segoe UI,Arial,sans-serif" font-size="62" font-weight="600" letter-spacing="-2">A lot of possibility.</text>
+    <path d="M65 304h665" stroke="#3269E8" stroke-opacity=".4"/>
+    <circle cx="69" cy="343" r="3" fill="#FF6B76"/>
+    <text x="85" y="348" fill="#BCBFC9" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">BROWSER TOOLS / AUTOMATION / INTEGRATIONS</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="419" rx="17.5" stroke="#3269E8" stroke-opacity=".4"/>
+</svg>
