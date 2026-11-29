@@ -11,6 +11,7 @@
   <a href="https://github.com/sx7u?tab=repositories">Explore my repositories</a>
   &nbsp; / &nbsp;
   <a href="https://www.tiktok.com/@.sx_7u">TikTok</a>
+  <a href="https://sx7ui.bond">Portfolio</a>
 </p>
 
 <p align="center">
