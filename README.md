@@ -1,19 +1,73 @@
-# 💫 About Me:
-🔭 I’m currently working on Nothing<br>⚡ Fun fact Life is Boringgg<br>🔁 All Repos Are Private GG 
+<p align="center">
+  <img src="./assets/banner.svg" alt="Shady / sx_7u — A little curiosity. A lot of possibility." width="100%" />
+</p>
 
+<p align="center">
+  <strong>Browser tools. Chat automations. Connected services.</strong><br />
+  I turn repetitive workflows and scattered data into useful tools.
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/cdxud) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@ripxshady)
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Deno JS](https://img.shields.io/badge/deno%20js-000000?style=for-the-badge&logo=deno&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=cdxud&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=cdxud&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=cdxud&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://github.com/sx7u?tab=repositories">Explore my repositories</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.tiktok.com/@.sx_7u">TikTok</a>
+</p>
 
-### ✍️ Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<p align="center">
+  Discord: <code>sx_7u</code> &nbsp; / &nbsp; Discord server: <strong>coming soon</strong>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=cdxud&icon=0&color=1)](https://visitcount.itsvg.in)
 
+### A bit about me
+
+I'm **Shady**, also known as **sx_7u**. I like figuring out how things work, connecting the pieces, and building something useful from the result.
+
+My projects range from browser scripts and extensions to bots for Discord, Messenger, WhatsApp, and Telegram. I work with integrations, databases, web scraping, and data pipelines. Reverse engineering is part of how I learn: read the source, trace the behavior, and build from what I find.
+
+### Out in the wild
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[FFBypasser](https://github.com/sx7u/FFBypasser)** | Browser scripts and a userscript for collecting share links, resolving direct URLs, and exporting results. | JavaScript · Browser APIs |
+| **[Mangas](https://github.com/sx7u/Mangas)** | A source-parser collection built on the Kotatsu ecosystem, with shared models and source-specific adapters. | Kotlin · Gradle |
+
+### From my workspace
+
+Some of my work lives outside public repositories:
+
+- **Discord Web Presence** — a Manifest V3 extension and local Node.js bridge connecting browser activity with Discord Rich Presence.
+- **Hina** — archived modular bots for Discord, Messenger, WhatsApp, and Telegram, with commands, media utilities, integrations, and MongoDB/SQLite persistence.
+- **ModConfig Guardian** — a TypeScript CLI and local web app for verified configuration snapshots, three-way merges, and recovery. Its integration tests cover Valheim/BepInEx.
+- **Helpers.js** — JavaScript service clients and scraping helpers for search, lyrics, media workflows, and speech integrations.
+- **Cenele** — a Node.js novel-to-EPUB workflow with chapter discovery, HTML extraction, request retries, and ordered book generation.
+- **Catalog Pipeline** — an HTML-to-CSV demo with validation, price normalization, deduplication, spreadsheet-safe export, and automated tests.
+
+### My toolkit
+
+- **Bots and integrations:** discord.js, Telegram API, WebSocket, and API integrations.
+- **Automation and web scraping:** browser automation, scheduled workflows, Cheerio, and data pipelines.
+- **Databases:** MongoDB and SQLite.
+- **Reverse engineering:** understanding software behavior, supported by scripting and systems languages.
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-090B10?style=flat-square&amp;logo=javascript&amp;logoColor=FAFAFA" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-090B10?style=flat-square&amp;logo=typescript&amp;logoColor=5C91FF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-090B10?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5C91FF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-090B10?style=flat-square&amp;logo=react&amp;logoColor=5C91FF" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-090B10?style=flat-square&amp;logo=nextdotjs&amp;logoColor=FAFAFA" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Kotlin-090B10?style=flat-square&amp;logo=kotlin&amp;logoColor=FF6B76" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Python-090B10?style=flat-square&amp;logo=python&amp;logoColor=FAFAFA" alt="Python" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/discord.js-090B10?style=flat-square&amp;logo=discorddotjs&amp;logoColor=5C91FF" alt="discord.js" />
+  <img src="https://img.shields.io/badge/MongoDB-090B10?style=flat-square&amp;logo=mongodb&amp;logoColor=FAFAFA" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLite-090B10?style=flat-square&amp;logo=sqlite&amp;logoColor=5C91FF" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Git-090B10?style=flat-square&amp;logo=git&amp;logoColor=FF6B76" alt="Git" />
+  <img src="https://img.shields.io/badge/PowerShell-090B10?style=flat-square&amp;logo=powershell&amp;logoColor=5C91FF" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-090B10?style=flat-square&amp;logo=cplusplus&amp;logoColor=5C91FF" alt="C and C++" />
+</p>
+
+---
+
+<p align="center"><sub>Embrace the glorious mess you are.</sub></p>
