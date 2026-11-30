@@ -70,6 +70,8 @@ Some of my work lives outside public repositories:
   <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-090B10?style=flat-square&amp;logo=cplusplus&amp;logoColor=5C91FF" alt="C and C++" />
 </p>
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ja3jxwa7tikj2bworvlh6jmtqm&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
+
 ---
 
 <p align="center"><sub>Embrace the glorious mess you are.</sub></p>
