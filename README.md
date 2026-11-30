@@ -78,6 +78,5 @@ Some of my work lives outside public repositories:
     />
   </a>
 </p>
----
 
 <p align="center"><sub>Embrace the glorious mess you are.</sub></p>
